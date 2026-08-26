@@ -1,7 +1,46 @@
 Bem vindo a Wiki!
-[Atualizações.md](https://github.com/user-attachments/files/31453855/Atualizacoes.md)
-[Como-Usar.md](https://github.com/user-attachments/files/31453856/Como-Usar.md)
-[Créditos.md](https://github.com/user-attachments/files/31453857/Creditos.md)
-[Home.md](https://github.com/user-attachments/files/31453858/Home.md)
-[Instalação.md](https://github.com/user-attachments/files/31453861/Instalacao.md)
-[Problemas-Comuns.md](https://github.com/user-attachments/files/31453862/Problemas-Comuns.md)
+
+# Como Usar
+
+## Pesquisar uma Game Pass
+
+No campo de pesquisa, insira:
+
+```text
+1748215795
+```
+
+ou um link de Game Pass do Roblox.
+
+Depois clique no botão de pesquisa.
+
+## Informações exibidas
+
+Quando disponíveis, o programa mostra:
+
+- ID da Game Pass
+- Nome
+- Criador
+- Creator ID
+- Preço
+- Status de venda
+- Descrição
+- Experiência vinculada
+- Universe ID
+- Place ID
+- Visibilidade pública
+- Faixa etária
+- Maturidade
+- Descritores de conteúdo
+
+## Várias Game Passes
+
+O programa aceita múltiplos IDs e mantém as pesquisas recentes na lista durante a sessão.
+
+## TXT e CSV
+
+Também é possível:
+
+- importar IDs através de um arquivo TXT;
+- exportar resultados para CSV.
+
